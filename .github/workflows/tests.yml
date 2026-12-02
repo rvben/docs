@@ -7,13 +7,13 @@ jobs:
   black:
     runs-on: ubuntu-latest
     steps:
-    - uses: actions/checkout@v2
+    - uses: actions/checkout@0717577d45739eb3c851188b29f50ed6c0b2194e # v2.8.0
     - name: Set up Python
-      uses: actions/setup-python@v2
+      uses: actions/setup-python@e9aba2c848f5ebd159c070c61ea2c4e2b122355e # v2.3.4
       with:
         python-version: '3.9'
     - name: Install deps
-      uses: knowsuchagency/poetry-install@v1
+      uses: knowsuchagency/poetry-install@4b11da4b50c609cb0dabbaa9dfe7d5cf3a328164 # v1
       env:
         POETRY_VIRTUALENVS_CREATE: false
     - name: Run black check
@@ -22,14 +22,14 @@ jobs:
   pytest:
     runs-on: ubuntu-latest
     steps:
-    - uses: actions/checkout@v2
+    - uses: actions/checkout@0717577d45739eb3c851188b29f50ed6c0b2194e # v2.8.0
     - name: Setup Python
-      uses: actions/setup-python@v2
+      uses: actions/setup-python@e9aba2c848f5ebd159c070c61ea2c4e2b122355e # v2.3.4
       with:
         python-version: "3.9"
 
     - name: Install Dependencies
-      uses: knowsuchagency/poetry-install@v1
+      uses: knowsuchagency/poetry-install@4b11da4b50c609cb0dabbaa9dfe7d5cf3a328164 # v1
       env:
         POETRY_VIRTUALENVS_CREATE: false
 
